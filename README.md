@@ -1,5 +1,7 @@
 # Corda | Leitor Guitar Pro
 
+**Site no GitHub Pages:** [Abrir Corda](https://leoportogtr86.github.io/corda-guitar-pro/)
+
 Leitor de tablaturas Guitar Pro com seleção de faixas, zoom e reprodução.
 
 [Visitar o site publicado](https://corda-guitar-pro.leoporto.chatgpt.site)
