@@ -2,3 +2,18 @@
 @media(min-width:1500px){.workspace{grid-template-columns:280px minmax(0,1fr)}}@media(max-width:1100px){.workspace{grid-template-columns:205px minmax(0,1fr)}.speed label{display:none}.transport{gap:10px}.metro{font-size:11px}.toolbar{flex-wrap:wrap}#filename{flex:1}.view-tools{margin-left:auto}}
 @media(max-width:760px){header{height:71px;padding:0 20px}.brand{font-size:33px}.brand span{display:none}.primary{font-size:12px;padding:11px 13px}main{padding:0 12px}.intro{padding:25px 8px}.intro p{font-size:14px;line-height:1.5}h1{letter-spacing:-.7px;max-width:420px}.workspace{display:flex;flex-direction:column;height:auto;min-height:600px;max-height:none}aside{border-right:0;border-bottom:1px solid var(--line);padding:14px 14px 8px;display:block}.side-heading{margin:0 0 8px}#tracks{display:flex;gap:6px;max-height:none;overflow-x:auto}.track{width:auto;flex-shrink:0;margin:0;padding:10px 12px;max-width:220px}.dropzone,.privacy{display:none}#track-info{display:inline-block;padding:8px 2px;font-size:11px}.solo{padding:4px 0 8px}.text-button{padding:4px 10px 8px 0}.reader{min-height:520px}.toolbar{padding:10px;gap:8px}#filename{width:100%;flex-basis:100%;font-size:11px}.view-tools{margin:0;width:100%;justify-content:space-between}select{font-size:12px}.zoom button{padding:5px 12px}.icon-button{padding:7px 10px}#sheet-scroll{height:480px;max-height:65dvh;flex:auto;margin:0 6px}#sheet{padding:8px 4px 15px;min-width:300px}.transport{flex-wrap:wrap;margin:0 6px 6px;padding:12px 10px;gap:11px}.play,.reset{height:39px;width:39px}#seek{min-width:55px}#time{font-size:10px}.speed{border:0;padding:0;flex:1}.speed label{display:block}.speed select{padding:8px 18px 8px 9px}.metro{font-size:12px}footer{flex-direction:column;gap:8px;padding:13px 4px 20px}.transport #time{margin-right:3px}}
 @media print{header,.intro,aside,.toolbar,.transport,footer,#notice,#loading{display:none!important}body,main,.workspace,.reader,#sheet-scroll{display:block!important;height:auto!important;max-height:none!important;overflow:visible!important;padding:0!important;margin:0!important;border:0!important;background:white!important}#sheet{padding:0}.at-cursor-bar,.at-cursor-beat{display:none!important}}
+
+/* A partitura é a protagonista; rótulos e transporte permanecem legíveis. */
+:root { --muted: #5d655e; }
+h2 { text-transform: none; letter-spacing: .02em; font-size: 13px; font-weight: 600; }
+#file-badge { font-size: 11px; letter-spacing: .03em; }
+.privacy, .text-button, #filename, footer { font-size: 12px; }
+#time { font-size: 12px; }
+@media (max-width: 480px) {
+  .view-tools { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; }
+  .view-tools > select { grid-column: 1 / -1; width: 100%; max-width: none; }
+  .zoom { justify-self: start; min-height: 44px; }
+  .zoom button { min-width: 42px; }
+  .view-tools > .icon-button { justify-self: end; min-width: 44px; min-height: 44px; }
+  .play, .reset { width: 44px; height: 44px; }
+}
